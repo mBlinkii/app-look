@@ -15,6 +15,11 @@ for (const [key, t] of Object.entries(d.designs)) {
   for (const v of ["text_primary", "text_muted", "accent_text", "good", "bad", "warn"]) for (const b of surfaces) pairs.push([`${v} on ${b}`, c[v], c[b], text]);
   pairs.push(["primary", c.primary_fg, c.primary_bg, text], ["primary hover", c.primary_fg, c.primary_hover_bg, text], ["danger", g.danger_fg, g.danger_bg, text], ["danger hover", g.danger_fg, g.danger_hover_bg, text], ["suggestion", c.good, sug, text], ["text selection", c.text_primary, sel, text], ["button hover", c.text_primary, c.card_border, text], ["bar", c.bar_fill, c.card_bg, graphic], ["scroll bar", c.bar_fill, c.app_bg, graphic]);
   for (const x of [...d.data_colors.order, d.data_colors.other]) pairs.push(["data " + x, x, c.card_bg, graphic]);
+  for (const [name, x] of Object.entries(d.accents)) {
+    const a = x[t.dark ? "dark" : "light"];
+    for (const b of surfaces) pairs.push([`${name} text on ${b}`, a.accent_text, c[b], text], [`${name} button on ${b}`, a.primary_bg, c[b], graphic]);
+    pairs.push([`${name} primary`, a.primary_fg, a.primary_bg, text], [`${name} primary hover`, a.primary_fg, a.primary_hover_bg, text], [`${name} text selection`, c.text_primary, mix(a.accent_text, c.card_bg, d.text_selection_surface[m]), text]);
+  }
   for (const [what, a, b, min] of pairs) { count++; if (ratio(a, b) < min) weak.push(`${key}, ${what}: ${ratio(a, b).toFixed(2)}`); }
 }
 fs.writeFileSync(at("docs/reference.html"), fs.readFileSync(at("tools/reference.template.html"), "utf8").replace("/*COLORS*/", css.join("\n")).replace("/*DATACOLORS*/[]", JSON.stringify(d.data_colors.order)));

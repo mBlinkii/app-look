@@ -33,6 +33,23 @@
     }
   },
   "all_designs": { "danger_bg": "#C0392B", "danger_hover_bg": "#A93226", "danger_fg": "#FFFFFF" },
+  "accents": {
+    "blue": {
+      "name": { "en": "Blue", "de": "Blau" },
+      "dark": { "accent_text": "#87B2E3", "primary_bg": "#6A9FDC", "primary_hover_bg": "#87B2E3", "primary_fg": "#0F161F" },
+      "light": { "accent_text": "#285F9F", "primary_bg": "#285F9F", "primary_hover_bg": "#225187", "primary_fg": "#FFFFFF" }
+    },
+    "teal": {
+      "name": { "en": "Teal", "de": "Türkis" },
+      "dark": { "accent_text": "#69BFAF", "primary_bg": "#49AB99", "primary_hover_bg": "#5EBAA9", "primary_fg": "#0F1F1C" },
+      "light": { "accent_text": "#1F6B5D", "primary_bg": "#1F6B5D", "primary_hover_bg": "#185348", "primary_fg": "#FFFFFF" }
+    },
+    "violet": {
+      "name": { "en": "Violet", "de": "Violett" },
+      "dark": { "accent_text": "#BEA4E5", "primary_bg": "#AD8CDE", "primary_hover_bg": "#C1A8E6", "primary_fg": "#150F1F" },
+      "light": { "accent_text": "#7248B1", "primary_bg": "#7248B1", "primary_hover_bg": "#64409C", "primary_fg": "#FFFFFF" }
+    }
+  },
   "first_start": { "system_dark": "graphite", "system_light": "light" },
   "data_colors": {
     "order": ["#5A8BCA", "#A8832E", "#9977BE", "#7A9546", "#BB6C92", "#998A31", "#1898B7", "#C36C6D", "#7683CB", "#649958", "#AE70A9", "#8D8F37"],

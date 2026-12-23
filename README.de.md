@@ -34,12 +34,18 @@ Die Technik bestimmst du, oder Claude wählt eine passende.
 
 ## Was immer gleich ist
 
-- drei Designs, Graphit, Schiefer und Hell, jederzeit umschaltbar
 - Fensteraufbau mit Seitenleiste, Kopfleiste und Karten
 - Schriftgrößen, Abstände, Knöpfe, Felder, Tabellen, Diagramme und Dialoge
 - gut lesbare Kontraste, sichtbarer Tastaturfokus und kurze, klare Texte
 
 Name, Icon, Menüpunkte, Inhalte und Funktionen bestimmt jedes Programm selbst.
+
+## Was du auswählst
+
+Bei einem neuen Programm stellt Claude zwei Fragen:
+
+- **Designs:** Graphit, Schiefer und Hell zum Umschalten, nur zwei davon oder nur eins
+- **Akzentfarbe:** der Standard, Blau, Türkis, Violett oder eine eigene Farbe
 
 ## Was drin ist
 

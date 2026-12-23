@@ -3,7 +3,7 @@
 > Übersetzung zum Nachlesen. Claude benutzt die englische Fassung in `plugin/skills/ui/`.
 
 Jedes Programm mit diesem Skill sieht gleich aus. Verschieden sind nur Name, Icon, Menüpunkte,
-Inhalte und Funktionen. Wer zwei dieser Programme nebeneinander öffnet, soll sie für Teile
+Inhalte, Funktionen sowie die gewählten Designs und die Akzentfarbe. Wer zwei dieser Programme nebeneinander öffnet, soll sie für Teile
 derselben Reihe halten.
 
 ## Quellen
@@ -22,6 +22,19 @@ Die Technik gehört nicht zum Design. Es gilt, was der Nutzer nennt oder das Pro
 Ist beides offen, eine passende wählen und in einem Satz begründen. Kann ein Baukasten einen Baustein
 nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Unterschied, ihn nennen.
 
+## Zwei Fragen bei einem neuen Programm
+
+Beide zusammen stellen, einmal, vor der ersten Skizze, auch wenn ein anderer Skill die Planung leitet:
+
+1. **Designs:** alle drei zum Umschalten (Standard), zwei davon oder nur eins? Graphit (dunkel, neutral), Schiefer
+   (dunkel, bläulich) und Hell nennen. Wenn nicht alle drei, fragen, welche.
+2. **Akzentfarbe:** der Standard jedes Designs, oder Blau, Türkis, Violett oder eine eigene Farbe? Je Design ist
+   auch eine andere Farbe möglich.
+
+Weglassen, was der Nutzer schon beantwortet hat. Überlässt er es Claude oder kann er nicht gefragt werden, gilt der
+Standard, mit kurzem Hinweis. Bei einer neuen Seite in einem bestehenden Programm nicht fragen, sondern beibehalten,
+was das Programm hat. Wie die Antworten umgesetzt werden, steht unter „Designs und Akzentfarbe“ in `bausteine.md`.
+
 ## Neues Programm oder neue Seite
 
 1. Menüpunkte, Hauptaktion und Inhalte aus der Aufgabe ableiten. Hat das Projekt schon ein eigenes,
@@ -29,20 +42,20 @@ nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Untersc
    ein anderer Skill die Planung leitet.
 2. `design.json` an **einer** Stelle im Code abbilden, mit denselben Rollennamen. Danach stehen
    nirgends sonst Farbwerte oder Schriftgrößen.
-3. Zuerst den Rahmen bauen (Seitenleiste, Kopfleiste, Inhalt, Design-Wahl), dann die Seiten aus den
+3. Zuerst den Rahmen bauen (Seitenleiste, Kopfleiste, Inhalt, bei mehr als einem Design die Design-Wahl), dann die Seiten aus den
    Bausteinen.
-4. Das Programm starten und in Graphit, Schiefer und Hell ansehen, dazu einmal im kleinsten Fenster
+4. Das Programm starten und in jedem gewählten Design ansehen, dazu einmal im kleinsten Fenster
    und mit eingeklappter Seitenleiste. Positionen und Farben in eigenen
    Bildschirmfotos messen, mit `aufbau.md` und `design.json` vergleichen, Abweichungen beheben.
 5. Erst dann „fertig“ melden. Lässt sich das Programm nicht starten oder ansehen, genau das sagen.
 
 ## Feste Regeln
 
-1. **Drei Designs:** Graphit, Schiefer, Hell, dazu „System“ (dunkel: Graphit, hell: Hell) als
-   Vorgabe beim ersten Start. Die Wahl wirkt sofort und bleibt gespeichert. Die Titelleiste des
+1. **Nur die gewählten Designs** aus Graphit, Schiefer und Hell. Mit einem dunklen und dem hellen gibt es
+   auch „System“, die Vorgabe beim ersten Start. Ein Wechsel wirkt sofort und bleibt gespeichert. Die Titelleiste des
    Fensters wird passend hell oder dunkel.
-2. **Keine Farbe je Programm.** Auch auf Wunsch nach „etwas Eigenem“ zuerst auf Name und Icon
-   verweisen. Besteht der Nutzer darauf, gilt sein Wort.
+2. **Eigene Farben nur als Akzent:** Flächen, Texte und Zustandsfarben bleiben wie in `design.json`. Besteht der
+   Nutzer auf mehr, gilt sein Wort.
 3. **Der Rahmen bleibt**, auch bei einem Programm mit nur einer Seite: Seitenleiste mit dieser Seite
    und „Einstellungen“.
 4. **Höchstens eine Hauptaktion je Bereich:** eine unten in der Seitenleiste, eine im Seitenkopf,

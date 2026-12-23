@@ -4,8 +4,10 @@ Prüfen ändert nichts. Erst berichten, dann auf das Ja warten.
 
 1. Finden, wo Farben, Größen und Bausteine festgelegt sind. Mit `design.json` vergleichen.
 2. Im übrigen Code nach festen Farbwerten und Schriftgrößen suchen, die daran vorbeigehen.
-3. Das Programm starten und jede Seite in allen drei Designs mit `aufbau.md` vergleichen. Dabei nur
+3. Das Programm starten und jede Seite in jedem angebotenen Design mit `aufbau.md` vergleichen. Dabei nur
    mit Beispieldaten arbeiten. Bilder mit echten Daten nicht speichern oder weitergeben.
+   Weniger Designs oder eine eigene Akzentfarbe sind erlaubt, siehe „Designs und Akzentfarbe“ in
+   `bausteine.md`. Dort nur den Kontrast prüfen.
 4. Rahmen, Zustände (Hover, Fokus, gesperrt, leer, Fehler), Tastatur und Texte gegen `bausteine.md`
    durchgehen.
 

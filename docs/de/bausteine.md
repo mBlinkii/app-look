@@ -31,6 +31,34 @@ Namen in `Codeschrift` sind Rollen aus `design.json`. Maße stehen dort, hier st
   außer in breiten Tabellen und Protokollen.
 - **Statuszeile unten:** nur, solange ein Vorgang läuft oder eine Meldung ansteht.
 
+## Designs und Akzentfarbe
+
+| Gewählt | Design-Wahl in Seitenleiste und Einstellungen | Beim ersten Start |
+|---|---|---|
+| alle drei | System, Graphit, Schiefer, Hell | System (dunkel: Graphit, hell: Hell) |
+| ein dunkles und Hell | System und diese beiden | System (dunkel: das gewählte dunkle) |
+| Graphit und Schiefer | diese beiden, kein „System“ | Graphit |
+| nur eins | keine, der Platz bleibt leer | dieses |
+
+Nicht gewählte Designs kommen im Code nicht vor. Die Titelleiste passt immer zum gezeigten Design.
+
+**Akzentfarbe:** Beim Standard bleiben alle Farben wie unter `designs`. Ein gewählter Akzent ersetzt genau vier Rollen
+in jedem Design, für das er gilt: `accent_text`, `primary_bg`, `primary_hover_bg` und `primary_fg`. Auch die Hauptaktion
+bekommt also die Farbe. Werte für Blau, Türkis und Violett stehen unter `accents`, `dark` für Graphit und Schiefer,
+`light` für Hell.
+
+Bei einer eigenen Farbe des Nutzers die vier Werte je Design ableiten. Den Farbton behalten und nur die Helligkeit
+ändern, so wenig wie möglich:
+
+- `accent_text`: Kontrast mindestens 4,5 auf `app_bg`, `sidebar_bg`, `card_bg`, `subtle_bg`, `nav_hover_bg` und
+  `nav_active_bg`.
+- `primary_bg`: mindestens 3 auf denselben Flächen. `primary_hover_bg` in dunklen Designs etwas heller, in Hell etwas
+  dunkler.
+- `primary_fg`: fast Schwarz oder Weiß, mindestens 4,5 auf beiden Knopffarben.
+
+Den Kontrast ausrechnen, nicht schätzen, und dem Nutzer sagen, wenn die Farbe angepasst werden musste. Ist es ein Rot,
+darauf hinweisen, dass es leicht mit Löschen und Fehlern verwechselt wird, und eine andere Farbe vorschlagen.
+
 ## Symbole
 
 Einfache Linien in der Textfarbe, 18 px, Strich 1,7 px, runde Formen mit kleinen Radien, keine Füllung
@@ -94,7 +122,8 @@ zarter Fläche. Ab zwei Reihen immer eine Legende. Werte erscheinen im Tooltip.
 
 ## Einstellungen
 
-Karten nach Themen, die Karte „Darstellung“ mit Design und Schriftgröße gehört immer dazu. Die
+Karten nach Themen, die Karte „Darstellung“ mit Design und Schriftgröße gehört immer dazu, bei nur einem
+Design allein mit der Schriftgröße. Die
 Schriftgröße ändert Text, Abstände und Höhen gemeinsam. Änderungen gelten sofort oder über
 „Übernehmen“ und „Verwerfen“, aber einheitlich im ganzen Programm.
 

@@ -15,6 +15,7 @@ You choose the technology, or Claude picks one that fits.
 
 One skill with the workflow and fixed rules, all colors and sizes as JSON, and descriptions of the layout
 and the components. There are three designs: Graphite, Slate and Light.
+For a new app Claude asks which of them you want and whether to use an accent color of your own.
 
 The plugin contains only text and JSON. It runs no programs of its own, connects to no service and
 collects no data.

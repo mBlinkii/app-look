@@ -31,6 +31,34 @@ Names in `code style` are roles from `design.json`. Sizes are listed there, beha
   wide tables and logs.
 - **Status line at the bottom:** only while a task is running or a message is pending.
 
+## Designs and accent color
+
+| Chosen | Picker in sidebar and settings | On first start |
+|---|---|---|
+| all three | System, Graphite, Slate, Light | System (dark: Graphite, light: Light) |
+| one dark and Light | System and these two | System (dark: the chosen dark one) |
+| Graphite and Slate | these two, no "System" | Graphite |
+| only one | none, its place stays empty | this one |
+
+Designs that were not chosen do not appear in the code. The title bar always matches the design shown.
+
+**Accent color:** with the standard, all colors stay as listed under `designs`. A chosen accent replaces exactly four
+roles in every design it applies to: `accent_text`, `primary_bg`, `primary_hover_bg` and `primary_fg`. So the primary
+button takes the color too. Values for Blue, Teal and Violet are listed under `accents`, with `dark` for Graphite and
+Slate and `light` for Light.
+
+For a color of the user's own, derive the four values per design. Keep the hue and change only the lightness, as
+little as possible:
+
+- `accent_text`: contrast of at least 4.5 on `app_bg`, `sidebar_bg`, `card_bg`, `subtle_bg`, `nav_hover_bg` and
+  `nav_active_bg`.
+- `primary_bg`: at least 3 on the same surfaces. `primary_hover_bg` a little lighter in dark designs, a little darker
+  in Light.
+- `primary_fg`: almost black or white, at least 4.5 on both button colors.
+
+Calculate the contrast, do not judge by eye, and tell the user if the color had to be adjusted. If the color is a red,
+say that it is easily confused with deleting and errors, and suggest another one.
+
 ## Icons
 
 Simple lines in the text color, 18 px, 1.7 px stroke, round shapes with small radii, no fill except dots and
@@ -104,7 +132,8 @@ on there is always a legend. Values appear in a tooltip.
 
 ## Settings
 
-One card per topic. The "Appearance" card with design and text size is always there. Text size scales text,
+One card per topic. The "Appearance" card with design and text size is always there, with only one design
+just text size. Text size scales text,
 gaps and heights together. Changes apply at once or through "Apply" and "Discard", but the same way across
 the whole app.
 

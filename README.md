@@ -33,12 +33,18 @@ You choose the technology, or Claude picks one that fits.
 
 ## What is always the same
 
-- three designs, Graphite, Slate and Light, switchable at any time
 - window layout with sidebar, top bar and cards
 - text sizes, spacing, buttons, fields, tables, charts and dialogs
 - readable contrast, visible keyboard focus and short, clear texts
 
 Name, icon, menu items, content and features are up to each app.
+
+## What you choose
+
+For a new app Claude asks two questions:
+
+- **Designs:** Graphite, Slate and Light to switch between, only two of them, or just one
+- **Accent color:** the standard, Blue, Teal, Violet or a color of your own
 
 ## What is inside
 
