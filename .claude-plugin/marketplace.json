@@ -3,6 +3,6 @@
   "description": "Marketplace for the app-look plugin",
   "owner": { "name": "Blinkii" },
   "plugins": [
-    { "name": "app-look", "source": "./", "description": "One consistent look for desktop apps, in any language or UI toolkit." }
+    { "name": "app-look", "source": "./plugin", "description": "One consistent look for desktop apps, in any language or UI toolkit." }
   ]
 }

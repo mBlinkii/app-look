@@ -35,7 +35,6 @@ instead of foreign default looks, a matching title bar.
 
 ## HTML (such as Tauri or Electron)
 
-- Define the roles as CSS variables per design. The reference page shows one way to do it and may serve as a
-  starting point, without its sample content.
+- Define the roles as CSS variables per design and switch them with one attribute on the root element.
 - Check scroll bars and drop-down lists, which otherwise follow the browser. Set `color-scheme`.
 - Turn off text selection on buttons and menu items so it feels like an app.

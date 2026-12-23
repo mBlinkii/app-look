@@ -42,7 +42,7 @@ h1 { font-size: 22px; line-height: 30px; margin: 0; flex: 1; }
 .card h2 { font-size: 15px; line-height: 20px; margin: 0 0 6px; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; container-type: normal; }
 .grid .card { margin: 0; } .metric { height: 124px; } .value { font-size: 26px; line-height: 34px; font-weight: 600; }
-@media (max-width: 919px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+section { container-type: inline-size; } @container (max-width: 631px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 .bar { height: 6px; border-radius: 3px; background: var(--bar-track); overflow: hidden; margin: 2px 0 4px; } .bar i { display: block; height: 100%; border-radius: 3px; background: var(--bar-fill); }
 /* Buttons */
 .button { height: 30px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--text-muted); background: var(--subtle-bg); cursor: pointer; white-space: nowrap; }

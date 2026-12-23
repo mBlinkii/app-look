@@ -35,6 +35,17 @@ Names in `code style` are roles from `design.json`. Sizes are listed there, beha
 Simple lines in the text color, 18 px, 1.7 px stroke, round shapes with small radii, no fill except dots and
 bars. Always drawn or SVG, no emojis and no icon fonts.
 
+Recurring icons on an 18 × 18 grid. Draw others in the same manner.
+
+```
+Overview   four rounded squares 5.5 × 5.5, radius 1.5, at 1.8/1.8  10.7/1.8  1.8/10.7  10.7/10.7
+List       lines M5.4 3.6h11.7 M5.4 9h11.7 M5.4 14.4h11.7, dots of radius 1.6 at x 1.8
+Statistics base line M1 17h16, filled bars 2.9 wide, radius 1, at x 2.7  7.6  12.4
+Settings   lines M1 2.7h9 M14.4 2.7H17 M1 9h2.2 M7.6 9H17 M1 15.3h7.2 M12.6 15.3H17,
+           circles of radius 2.2 at 12.2/2.7  5.4/9  10.4/15.3
+Collapse   M9 3L3 9l6 6 M15 3L9 9l6 6, mirrored for expand
+```
+
 ## Surfaces
 
 - **Card:** `card_bg`, border `card_border`, semibold title. Cards never sit inside cards.

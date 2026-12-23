@@ -13,8 +13,10 @@ Talk to the user in their language.
 ## Sources
 
 - `design.json`: binding colors and sizes. Look values up there, never estimate or recall them.
-- `reference.html`: binding look. If it contradicts a text, `design.json` wins for values and the
-  reference page wins for everything else.
+- `pictures/`: binding look, pictures of the reference page named `<design>-<page>.png` with the pages
+  `overview`, `items`, `components` and `settings`, plus `slate-dialog.png` and
+  `slate-smallest-collapsed.png`. If they contradict a text, `design.json` wins for values and the pictures
+  win for everything else. Look at `slate-overview.png` and `slate-components.png` before building.
 - `references/components.md`: read before building the interface.
 - `references/review.md`: read when an existing app is reviewed or aligned.
 - `references/tech.md`: read only when using egui, Slint or HTML.
@@ -33,8 +35,8 @@ component as in the reference, draw it yourself. If a difference remains, say so
    text size appears anywhere else.
 3. Build the frame first (sidebar, top bar, content, design picker), then the pages from the components.
 4. Run the app and look at it in Graphite, Slate and Light, plus once in the smallest window and once
-   with the sidebar collapsed. Compare with the same view of the reference page, for example
-   `reference.html#slate/settings`. Fix deviations.
+   with the sidebar collapsed. Compare with the same view in `pictures/`, for example
+   `slate-settings.png`. Fix deviations.
 5. Only then report it as done. If the app cannot be run or viewed, say exactly that.
 
 ## Fixed rules

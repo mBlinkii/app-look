@@ -1,6 +1,6 @@
 # app-look (deutsche Fassung)
 
-> Übersetzung zum Nachlesen. Claude benutzt die englische Fassung in `skills/ui/`.
+> Übersetzung zum Nachlesen. Claude benutzt die englische Fassung in `plugin/skills/ui/`.
 
 Jedes Programm mit diesem Skill sieht gleich aus. Verschieden sind nur Name, Icon, Menüpunkte,
 Inhalte und Funktionen. Wer zwei dieser Programme nebeneinander öffnet, soll sie für Teile
@@ -10,7 +10,7 @@ derselben Reihe halten.
 
 - `design.json`: verbindliche Farben und Maße. Werte dort nachschlagen, nie schätzen oder aus dem
   Gedächtnis nehmen.
-- `reference.html`: verbindliches Aussehen. Bei Widerspruch zu einem Text gilt für Werte `design.json`,
+- `pictures/`: verbindliches Aussehen, Bilder der Musterseite je Design und Seite. Bei Widerspruch zu einem Text gilt für Werte `design.json`,
   für alles andere die Musterseite.
 - `bausteine.md`: vor dem Bau der Oberfläche lesen.
 - `pruefung.md`: lesen, wenn ein bestehendes Programm geprüft oder angeglichen wird.
@@ -32,7 +32,7 @@ nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Untersc
    Bausteinen.
 4. Das Programm starten und in Graphit, Schiefer und Hell ansehen, dazu einmal im kleinsten Fenster
    und mit eingeklappter Seitenleiste. Mit derselben Ansicht der Musterseite vergleichen, etwa
-   `reference.html#slate/settings`. Abweichungen beheben.
+   `slate-settings.png` in `pictures/`. Abweichungen beheben.
 5. Erst dann „fertig“ melden. Lässt sich das Programm nicht starten oder ansehen, genau das sagen.
 
 ## Feste Regeln

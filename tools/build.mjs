@@ -1,7 +1,7 @@
-// Builds skills/ui/reference.html from design.json and checks all color contrasts.
-// Run after every change to design.json or the template: node tools/build.mjs
+// Builds docs/reference.html from design.json and checks all color contrasts.
+// Run after every change to design.json or the template: node tools/build.mjs, then node tools/pictures.mjs
 import fs from "node:fs";
-const at = p => new URL("../" + p, import.meta.url), d = JSON.parse(fs.readFileSync(at("skills/ui/design.json"), "utf8"));
+const at = p => new URL("../" + p, import.meta.url), d = JSON.parse(fs.readFileSync(at("plugin/skills/ui/design.json"), "utf8"));
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 const mix = (a, b, t) => "#" + rgb(a).map((x, i) => Math.round(x * t + rgb(b)[i] * (1 - t)).toString(16).padStart(2, "0")).join("").toUpperCase();
 const lum = h => { const c = rgb(h).map(x => (x /= 255) <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
@@ -17,6 +17,6 @@ for (const [key, t] of Object.entries(d.designs)) {
   for (const x of [...d.data_colors.order, d.data_colors.other]) pairs.push(["data " + x, x, c.card_bg, graphic]);
   for (const [what, a, b, min] of pairs) { count++; if (ratio(a, b) < min) weak.push(`${key}, ${what}: ${ratio(a, b).toFixed(2)}`); }
 }
-fs.writeFileSync(at("skills/ui/reference.html"), fs.readFileSync(at("tools/reference.template.html"), "utf8").replace("/*COLORS*/", css.join("\n")).replace("/*DATACOLORS*/[]", JSON.stringify(d.data_colors.order)));
+fs.writeFileSync(at("docs/reference.html"), fs.readFileSync(at("tools/reference.template.html"), "utf8").replace("/*COLORS*/", css.join("\n")).replace("/*DATACOLORS*/[]", JSON.stringify(d.data_colors.order)));
 console.log(`${count} color pairs checked, too weak: ${weak.length ? "\n" + weak.join("\n") : "none"}`);
 process.exitCode = weak.length ? 1 : 0;

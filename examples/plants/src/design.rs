@@ -1,4 +1,4 @@
-//! The only place with colors and text sizes. Mapped from skills/ui/design.json, same role names.
+//! The only place with colors and text sizes. Mapped from plugin/skills/ui/design.json, same role names.
 
 use eframe::egui::{self, Color32, CornerRadius, FontFamily, FontId, Margin, Shadow, Stroke, TextStyle, vec2};
 use std::sync::atomic::{AtomicUsize, Ordering};
@@ -173,7 +173,7 @@ mod tests {
     /// The colors here are the ones in design.json.
     #[test]
     fn matches_design_json() {
-        let j: serde_json::Value = serde_json::from_str(include_str!("../../../skills/ui/design.json")).unwrap();
+        let j: serde_json::Value = serde_json::from_str(include_str!("../../../plugin/skills/ui/design.json")).unwrap();
         let hex = |c: Color32| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b());
         for (d, key) in DESIGNS.iter().zip(["graphite", "slate", "light"]) {
             let c = &j["designs"][key]["colors"];
