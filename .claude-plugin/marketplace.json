@@ -1,0 +1,8 @@
+{
+  "name": "app-look",
+  "description": "Marktplatz mit dem Plugin app-look",
+  "owner": { "name": "Blinkii" },
+  "plugins": [
+    { "name": "app-look", "source": "./", "description": "Einheitliches Aussehen für Desktop-Programme, unabhängig von der Technik." }
+  ]
+}

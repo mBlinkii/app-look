@@ -1,0 +1,71 @@
+{
+  "hinweis": "Verbindliche Werte. Farben als #RRGGBB, Maße in logischen Pixeln bei 100 % Skalierung.",
+  "designs": {
+    "graphit": {
+      "name": "Graphit", "dunkel": true,
+      "farben": {
+        "app_bg": "#171717", "sidebar_bg": "#1D1D1D", "card_bg": "#1D1D1D", "card_border": "#2C2C2C",
+        "subtle_bg": "#262626", "nav_hover_bg": "#232323", "nav_active_bg": "#2B2B2B",
+        "text_primary": "#ECECEA", "text_muted": "#9C9C97", "bar_track": "#2A2A2A", "bar_fill": "#B9B9B4",
+        "good": "#7CC08A", "bad": "#E08080", "warn": "#D9B15E", "accent_text": "#DDB07A",
+        "primary_bg": "#ECECEA", "primary_hover_bg": "#FFFFFF", "primary_fg": "#171717"
+      }
+    },
+    "schiefer": {
+      "name": "Schiefer", "dunkel": true,
+      "farben": {
+        "app_bg": "#26282C", "sidebar_bg": "#202226", "card_bg": "#2B2D32", "card_border": "#3A3D43",
+        "subtle_bg": "#33363C", "nav_hover_bg": "#2D3035", "nav_active_bg": "#34373D",
+        "text_primary": "#E4E6EA", "text_muted": "#A6AAB2", "bar_track": "#34373D", "bar_fill": "#7D828B",
+        "good": "#7CC6A0", "bad": "#E58A8A", "warn": "#DDB868", "accent_text": "#6FC3B2",
+        "primary_bg": "#5FB3A3", "primary_hover_bg": "#72C2B3", "primary_fg": "#10201D"
+      }
+    },
+    "hell": {
+      "name": "Hell", "dunkel": false,
+      "farben": {
+        "app_bg": "#FBFBFA", "sidebar_bg": "#F3F3F1", "card_bg": "#FFFFFF", "card_border": "#E4E4E0",
+        "subtle_bg": "#EFEFEC", "nav_hover_bg": "#ECECE9", "nav_active_bg": "#E5E5E1",
+        "text_primary": "#1C1C1A", "text_muted": "#63635C", "bar_track": "#E9E9E5", "bar_fill": "#8A8A84",
+        "good": "#2B7441", "bad": "#B83427", "warn": "#8C5B0E", "accent_text": "#8F5419",
+        "primary_bg": "#1C1C1A", "primary_hover_bg": "#3A3A37", "primary_fg": "#FBFBFA"
+      }
+    }
+  },
+  "alle_designs": { "danger_bg": "#C0392B", "danger_hover_bg": "#A93226", "danger_fg": "#FFFFFF" },
+  "erster_start": { "system_dunkel": "graphit", "system_hell": "hell" },
+  "datenfarben": {
+    "reihenfolge": ["#5A8BCA", "#A8832E", "#9977BE", "#7A9546", "#BB6C92", "#998A31", "#1898B7", "#C36C6D", "#7683CB", "#649958", "#AE70A9", "#8D8F37"],
+    "sonstige": "#8A8F97"
+  },
+  "schrift": {
+    "familien": ["Segoe UI", "system-ui", "sans-serif"], "festbreite": ["Consolas", "ui-monospace", "monospace"],
+    "gewicht_normal": 400, "gewicht_halbfett": 600,
+    "klein": 12, "beschriftung": 13, "text": 14, "festbreite_groesse": 13, "kartentitel": 15,
+    "zwischentitel": 17, "dialogtitel": 20, "seitentitel": 22, "kennzahl": 26
+  },
+  "fenster": { "start": [1280, 860], "minimum": [860, 560] },
+  "seitenleiste": {
+    "breite": 224, "breite_eingeklappt": 64, "rand_x": 12, "rand_y": 16, "app_icon": 22, "abstand_nach_marke": 14,
+    "zeile": 32, "zeilenabstand": 2, "symbol": 18, "symbol_strich": 1.7, "symbol_x": 10, "text_x": 38,
+    "abschnitt_abstand": 18, "abschnitt_zeile": 26, "farbpunkt": 8, "einklappen_zeile": 30
+  },
+  "kopfleiste": { "rand_links": 32, "rand_rechts": 24, "rand_y": 8, "linie_unten": 1 },
+  "inhalt": { "rand_links": 32, "rand_rechts": 32, "rand_oben": 26, "rand_unten": 18, "titel_abstand": 12 },
+  "karte": { "radius": 8, "linie": 1, "rand_x": 16, "rand_y": 14, "abstand": 16, "titel_abstand": 6 },
+  "kennzahl": { "hoehe": 124, "spalten": 3, "spalten_schmal": 2, "schmal_unter_inhaltsbreite": 632 },
+  "bedienung": {
+    "radius": 6, "linie": 1, "fokus_linie": 2, "fokus_abstand_gefuellte_knoepfe": 2, "hoehe": 30, "hoehe_hauptaktion": 32, "innen_x": 12, "innen_y": 6,
+    "abstand_x": 8, "abstand_y": 6, "gesperrt_deckkraft": 0.5,
+    "feld_text": 260, "feld_zahl": 115, "beschriftung_spalte": 262,
+    "auswahlkreis": 16, "auswahlpunkt": 8, "schieber_spur": 6, "schieber_griff": 16, "reiter_strich": 2
+  },
+  "balken": { "hoehe": 6, "radius": 3 },
+  "tabelle": { "spaltenabstand": 24, "zeile_innen_y": 9, "linie": 1 },
+  "diagramm": { "hoehe": 200, "balken_max": 24, "balken_radius_oben": 4, "stapel_luecke": 2, "linie": 2, "gitter": 1, "achse_breite": 52, "flaeche_deckkraft": 0.18 },
+  "dialog": { "min": 400, "max": 640, "radius": 8, "rand": 14, "abdunkeln": 0.6, "abdunkeln_hell": 0.4 },
+  "tooltip": { "max": 420, "radius": 6, "rand": 8 },
+  "hinweisflaeche": { "mischung_dunkel": 0.14, "mischung_hell": 0.07 },
+  "auswahlflaeche": { "mischung_dunkel": 0.16, "mischung_hell": 0.14 },
+  "kontrast": { "text": 4.5, "bedienelement_und_grafik": 3.0 }
+}
