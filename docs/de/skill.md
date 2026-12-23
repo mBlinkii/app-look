@@ -10,9 +10,8 @@ derselben Reihe halten.
 
 - `design.json`: verbindliche Farben und Maße. Werte dort nachschlagen, nie schätzen oder aus dem
   Gedächtnis nehmen.
-- Ordner pictures neben dem Skill: verbindliches Aussehen, Bilder der Musterseite je Design und Seite,
-  dazu ein Dialog und das kleinste Fenster. Bei Widerspruch zu einem Text gilt für Werte `design.json`,
-  für alles andere das Bild.
+- `aufbau.md`: verbindliches Aussehen des fertigen Fensters mit Positionen. Vor dem Bau der Oberfläche lesen.
+  Bei Widerspruch gilt für Werte `design.json`.
 - `bausteine.md`: vor dem Bau der Oberfläche lesen.
 - `pruefung.md`: lesen, wenn ein bestehendes Programm geprüft oder angeglichen wird.
 - `technik.md`: nur lesen, wenn egui, Slint oder HTML benutzt wird.
@@ -32,8 +31,8 @@ nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Untersc
 3. Zuerst den Rahmen bauen (Seitenleiste, Kopfleiste, Inhalt, Design-Wahl), dann die Seiten aus den
    Bausteinen.
 4. Das Programm starten und in Graphit, Schiefer und Hell ansehen, dazu einmal im kleinsten Fenster
-   und mit eingeklappter Seitenleiste. Mit dem Bild derselben Ansicht vergleichen und
-   Abweichungen beheben.
+   und mit eingeklappter Seitenleiste. Positionen und Farben in eigenen
+   Bildschirmfotos messen, mit `aufbau.md` und `design.json` vergleichen, Abweichungen beheben.
 5. Erst dann „fertig“ melden. Lässt sich das Programm nicht starten oder ansehen, genau das sagen.
 
 ## Feste Regeln

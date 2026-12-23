@@ -44,6 +44,7 @@
     "small": 12, "label": 13, "body": 14, "monospace_size": 13, "card_title": 15,
     "subheading": 17, "dialog_title": 20, "page_title": 22, "metric": 26
   },
+  "line_height": { "small": 16, "label": 18, "body": 19, "card_title": 20, "dialog_title": 27, "page_title": 30, "metric": 34 },
   "window": { "initial": [1280, 860], "minimum": [860, 560] },
   "sidebar": {
     "width": 224, "width_collapsed": 64, "padding_x": 12, "padding_y": 16, "app_icon": 22, "gap_after_brand": 14,
@@ -62,7 +63,7 @@
   },
   "bar": { "height": 6, "radius": 3 },
   "table": { "column_gap": 24, "row_padding_y": 9, "border": 1 },
-  "chart": { "height": 200, "bar_max": 24, "bar_radius_top": 4, "stack_gap": 2, "border": 2, "grid": 1, "axis_width": 52, "area_opacity": 0.18 },
+  "chart": { "height": 200, "bar_max": 24, "bar_radius_top": 4, "stack_gap": 2, "line": 2, "grid": 1, "axis_width": 52, "area_opacity": 0.18 },
   "dialog": { "min": 400, "max": 640, "radius": 8, "padding": 14, "scrim": 0.6, "scrim_light": 0.4 },
   "tooltip": { "max": 420, "radius": 6, "padding": 8 },
   "suggestion_surface": { "mix_dark": 0.14, "mix_light": 0.07 },

@@ -48,15 +48,14 @@ Name, Icon, Menüpunkte, Inhalte und Funktionen bestimmt jedes Programm selbst.
 | [`plugin/skills/ui/SKILL.md`](plugin/skills/ui/SKILL.md) | Ablauf und feste Regeln (englisch) |
 | [`plugin/skills/ui/design.json`](plugin/skills/ui/design.json) | alle Farben und Maße, maschinenlesbar |
 | [`docs/reference.html`](docs/reference.html) | Musterseite mit allen Bausteinen, im Browser öffnen |
-| [`plugin/skills/ui/pictures/`](plugin/skills/ui/pictures) | Bilder der Musterseite, damit arbeitet der Skill |
-| [`plugin/skills/ui/references/`](plugin/skills/ui/references) | Bausteine, Prüfung, optionale Hinweise zu egui, Slint und HTML (englisch) |
+| [`plugin/skills/ui/references/`](plugin/skills/ui/references) | Aufbau, Bausteine, Prüfung, optionale Hinweise zu egui, Slint und HTML (englisch) |
 | [`examples/plants/`](examples/plants) | Beispielprogramm |
 | [`docs/de/`](docs/de) | deutsche Fassung des Skills |
 
 ## Design ändern
 
-Ändere `plugin/skills/ui/design.json` oder `tools/reference.template.html` und führe `node tools/build.mjs` und `node tools/pictures.mjs` aus. Das baut
-die Musterseite und ihre Bilder neu und prüft, ob alle Farben lesbar sind. Das Beispielprogramm hat eine eigene Kopie der Farben,
+Ändere `plugin/skills/ui/design.json` oder `tools/reference.template.html` und führe `node tools/build.mjs` aus. Das baut
+die Musterseite neu und prüft, ob alle Farben lesbar sind. Ändern sich Maße, passe auch `references/layout.md` an. Das Beispielprogramm hat eine eigene Kopie der Farben,
 `cargo test` meldet Abweichungen. Claude benutzt die englische Fassung, Änderungen gehören also in beide.
 
 Schriftdateien sind nicht enthalten. Die Programme nutzen die Schrift des Systems.

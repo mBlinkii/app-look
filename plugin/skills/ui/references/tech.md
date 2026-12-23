@@ -27,7 +27,7 @@ instead of foreign default looks, a matching title bar.
 
 - Define the roles as `export global Theme` and set them from the program when the design changes. Also switch
   `Palette.color-scheme` so standard elements follow.
-- `ComboBox`, `LineEdit` and similar have their own look. Where it differs from the reference, build your own
+- `ComboBox`, `LineEdit` and similar have their own look. Where it differs from `layout.md`, build your own
   components.
 - The note on winit under egui applies here too.
 - Depending on the chosen license, Slint requires a visible notice. Put it in the settings or, small, at the end

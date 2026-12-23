@@ -13,11 +13,8 @@ Talk to the user in their language.
 ## Sources
 
 - `design.json`: binding colors and sizes. Look values up there, never estimate or recall them.
-- The pictures folder next to this file: binding look. It shows the reference page in each design (graphite,
-  slate, light) with the pages overview, items, components and settings; file names are design, hyphen, page.
-  Two more show a dialog and the smallest window with the sidebar collapsed, both in slate. View the slate
-  overview and the slate components before building. If a picture contradicts a text, `design.json` wins for
-  values and the picture wins for everything else.
+- `references/layout.md`: binding look of the finished window with positions. Read before building the
+  interface. If it contradicts `design.json`, `design.json` wins for values.
 - `references/components.md`: read before building the interface.
 - `references/review.md`: read when an existing app is reviewed or aligned.
 - `references/tech.md`: read only when using egui, Slint or HTML.
@@ -26,7 +23,7 @@ Talk to the user in their language.
 
 Technology is not part of the design. Use what the user names or what the project already uses. If both
 are open, pick something suitable and give the reason in one sentence. If a toolkit cannot show a
-component as in the reference, draw it yourself. If a difference remains, say so.
+component as described, draw it yourself. If a difference remains, say so.
 
 ## New app or new page
 
@@ -36,8 +33,8 @@ component as in the reference, draw it yourself. If a difference remains, say so
    text size appears anywhere else.
 3. Build the frame first (sidebar, top bar, content, design picker), then the pages from the components.
 4. Run the app and look at it in Graphite, Slate and Light, plus once in the smallest window and once
-   with the sidebar collapsed. Compare with the picture of the same view and fix
-   deviations.
+   with the sidebar collapsed. Measure positions and colors in your own screenshots,
+   compare with `layout.md` and `design.json`, and fix deviations.
 5. Only then report it as done. If the app cannot be run or viewed, say exactly that.
 
 ## Fixed rules

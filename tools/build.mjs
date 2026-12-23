@@ -1,5 +1,5 @@
 // Builds docs/reference.html from design.json and checks all color contrasts.
-// Run after every change to design.json or the template: node tools/build.mjs, then node tools/pictures.mjs
+// Run after every change to design.json or the template: node tools/build.mjs
 import fs from "node:fs";
 const at = p => new URL("../" + p, import.meta.url), d = JSON.parse(fs.readFileSync(at("plugin/skills/ui/design.json"), "utf8"));
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -8,7 +8,7 @@ const lum = h => { const c = rgb(h).map(x => (x /= 255) <= .04045 ? x / 12.92 : 
 const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
 const css = [], weak = []; let count = 0;
 for (const [key, t] of Object.entries(d.designs)) {
-  const c = t.colors, m = t.dark ? "mix_dark" : "mix_light", { text, controls_and_graphics: graphic } = d.contrast;
+  const c = t.colors, m = t.dark ? "mix_dark" : "mix_light", { body: text, controls_and_graphics: graphic } = d.contrast;
   const sug = mix(c.good, c.card_bg, d.suggestion_surface[m]), sel = mix(c.accent_text, c.card_bg, d.text_selection_surface[m]);
   css.push(`[data-design="${key}"] { color-scheme: ${t.dark ? "dark" : "light"}; ${Object.entries(c).map(([a, b]) => `--${a.replaceAll("_", "-")}: ${b};`).join(" ")} --suggestion-bg: ${sug}; --selection-bg: ${sel}; --scrim: ${t.dark ? d.dialog.scrim : d.dialog.scrim_light}; }`);
   const surfaces = ["app_bg", "sidebar_bg", "card_bg", "subtle_bg", "nav_hover_bg", "nav_active_bg"], g = d.all_designs, pairs = [];

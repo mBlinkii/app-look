@@ -4,7 +4,7 @@ A review changes nothing. Report first, then wait for a yes.
 
 1. Find where colors, sizes and components are defined. Compare with `design.json`.
 2. Search the rest of the code for fixed colors and text sizes that bypass them.
-3. Run the app and compare every page in all three designs with the reference pictures. Use sample data only. Do
+3. Run the app and compare every page in all three designs with `layout.md`. Use sample data only. Do
    not save or share pictures that show real data.
 4. Go through frame, states (hover, focus, disabled, empty, error), keyboard and texts with `components.md`.
 

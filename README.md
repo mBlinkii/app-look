@@ -47,15 +47,14 @@ Name, icon, menu items, content and features are up to each app.
 | [`plugin/skills/ui/SKILL.md`](plugin/skills/ui/SKILL.md) | workflow and fixed rules |
 | [`plugin/skills/ui/design.json`](plugin/skills/ui/design.json) | all colors and sizes, machine-readable |
 | [`docs/reference.html`](docs/reference.html) | reference page with every component, open it in a browser |
-| [`plugin/skills/ui/pictures/`](plugin/skills/ui/pictures) | pictures of the reference page, used by the skill |
-| [`plugin/skills/ui/references/`](plugin/skills/ui/references) | components, reviewing, optional notes on egui, Slint and HTML |
+| [`plugin/skills/ui/references/`](plugin/skills/ui/references) | layout, components, reviewing, optional notes on egui, Slint and HTML |
 | [`examples/plants/`](examples/plants) | sample app |
 | [`docs/de/`](docs/de) | German translation of the skill |
 
 ## Change the design
 
-Edit `plugin/skills/ui/design.json` or `tools/reference.template.html`, then run `node tools/build.mjs` and `node tools/pictures.mjs`. They rebuild the
-reference page and its pictures and check that all colors are readable. The sample app has its own copy of the colors; `cargo test`
+Edit `plugin/skills/ui/design.json` or `tools/reference.template.html`, then run `node tools/build.mjs`. It rebuilds the
+reference page and checks that all colors are readable. If sizes change, adjust `references/layout.md` too. The sample app has its own copy of the colors; `cargo test`
 reports any difference.
 
 Font files are not included. Apps use the font of the system.
