@@ -8,7 +8,7 @@ unterscheiden sich, das Design nicht. Es ist an keine Programmiersprache gebunde
 In Claude Code:
 
 ```
-/plugin marketplace add Blinkii/app-look
+/plugin marketplace add mBlinkii/app-look
 /plugin install app-look@app-look
 ```
 
