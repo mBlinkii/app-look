@@ -24,10 +24,11 @@ nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Untersc
 
 ## Zwei Fragen bei einem neuen Programm
 
-Beide zusammen stellen, einmal, vor der ersten Skizze, auch wenn ein anderer Skill die Planung leitet:
+Beide zusammen stellen, einmal, auch wenn ein anderer Skill die Planung leitet. Die Antwort abwarten und erst dann
+die erste Skizze zeigen, damit sie schon dazu passt:
 
 1. **Designs:** alle drei zum Umschalten (Standard), zwei davon oder nur eins? Graphit (dunkel, neutral), Schiefer
-   (dunkel, bläulich) und Hell nennen. Wenn nicht alle drei, fragen, welche.
+   (dunkel, bläulich) und Hell nennen, in der Sprache des Nutzers wie unter `name` in `design.json`. Wenn nicht alle drei, fragen, welche.
 2. **Akzentfarbe:** der Standard jedes Designs, oder Blau, Türkis, Violett oder eine eigene Farbe? Je Design ist
    auch eine andere Farbe möglich.
 
@@ -58,8 +59,9 @@ was das Programm hat. Wie die Antworten umgesetzt werden, steht unter „Designs
    Nutzer auf mehr, gilt sein Wort.
 3. **Der Rahmen bleibt**, auch bei einem Programm mit nur einer Seite: Seitenleiste mit dieser Seite
    und „Einstellungen“.
-4. **Höchstens eine Hauptaktion je Bereich:** eine unten in der Seitenleiste, eine im Seitenkopf,
-   eine im Dialog. Alles andere ist ein Standardknopf.
+4. **Höchstens eine Hauptaktion je Bereich:** Die Hauptaktion des Programms, etwa einen Eintrag anlegen, steht immer
+   unten in der Seitenleiste. Der Seitenkopf darf eine andere haben, die allein zu dieser Seite gehört, ein
+   Dialog hat seine eigene. Alles andere ist ein Standardknopf.
 5. **Rot gefüllt** ist nur, was etwas endgültig löscht oder abbricht.
 6. **Farbe trägt nie allein die Bedeutung.** Immer Text, Zeichen oder Form dazu.
 7. **Datenfarben** nur für Daten, in fester Reihenfolge, je Gruppe überall dieselbe Farbe.

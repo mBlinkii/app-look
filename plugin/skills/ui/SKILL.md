@@ -27,10 +27,12 @@ component as described, draw it yourself. If a difference remains, say so.
 
 ## Two questions for a new app
 
-Ask both together, once, before the first sketch, even when another skill leads the planning:
+Ask both together, once, even when another skill leads the planning. Wait for the answer before showing the first
+sketch, so that the sketch already fits it:
 
 1. **Designs:** all three to switch between (standard), two of them, or just one? Name Graphite (dark, neutral),
-   Slate (dark, bluish) and Light. If not all three, ask which.
+   Slate (dark, bluish) and Light, in the user's language as listed under `name` in `design.json`.
+   If not all three, ask which.
 2. **Accent color:** the standard of each design, or Blue, Teal, Violet or a color of their own? Different colors
    per design are possible.
 
@@ -59,8 +61,9 @@ For a new page in an existing app do not ask, keep what the app has. How to appl
 2. **Own colors only as accent:** surfaces, text and state colors stay as in `design.json`. If the user insists
    on more, their word counts.
 3. **The frame stays**, even for an app with a single page: a sidebar with that page and "Settings".
-4. **At most one primary action per area:** one at the bottom of the sidebar, one in the page header, one
-   in a dialog. Everything else is a default button.
+4. **At most one primary action per area:** the app's main action, such as creating an entry, is always at the bottom
+   of the sidebar. The page header may have a different one that belongs to that page alone, a dialog has one of
+   its own. Everything else is a default button.
 5. **Filled red** is only for what deletes or aborts something for good.
 6. **Color never carries meaning alone.** Always add text, a sign or a shape.
 7. **Data colors** are only for data, in the fixed order, with the same color per group everywhere.

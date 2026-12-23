@@ -38,7 +38,7 @@ Names in `code style` are roles from `design.json`. Sizes are listed there, beha
 | all three | System, Graphite, Slate, Light | System (dark: Graphite, light: Light) |
 | one dark and Light | System and these two | System (dark: the chosen dark one) |
 | Graphite and Slate | these two, no "System" | Graphite |
-| only one | none, its place stays empty | this one |
+| only one | none, the primary action moves down to 8 px above "Collapse" | this one |
 
 Designs that were not chosen do not appear in the code. The title bar always matches the design shown.
 
@@ -133,8 +133,8 @@ on there is always a legend. Values appear in a tooltip.
 ## Settings
 
 One card per topic. The "Appearance" card with design and text size is always there, with only one design
-just text size. Text size scales text,
-gaps and heights together. Changes apply at once or through "Apply" and "Discard", but the same way across
+just text size. Text size is always a slider with the steps 80, 90, 100, 110, 125, 150 %, 100 % at first start, the value next to it. It
+scales text, gaps and heights together. Changes apply at once or through "Apply" and "Discard", but the same way across
 the whole app.
 
 ## Window and icon

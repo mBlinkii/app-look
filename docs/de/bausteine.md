@@ -38,7 +38,7 @@ Namen in `Codeschrift` sind Rollen aus `design.json`. Maße stehen dort, hier st
 | alle drei | System, Graphit, Schiefer, Hell | System (dunkel: Graphit, hell: Hell) |
 | ein dunkles und Hell | System und diese beiden | System (dunkel: das gewählte dunkle) |
 | Graphit und Schiefer | diese beiden, kein „System“ | Graphit |
-| nur eins | keine, der Platz bleibt leer | dieses |
+| nur eins | keine, die Hauptaktion rückt nach unten, 8 px über „Einklappen“ | dieses |
 
 Nicht gewählte Designs kommen im Code nicht vor. Die Titelleiste passt immer zum gezeigten Design.
 
@@ -123,8 +123,8 @@ zarter Fläche. Ab zwei Reihen immer eine Legende. Werte erscheinen im Tooltip.
 ## Einstellungen
 
 Karten nach Themen, die Karte „Darstellung“ mit Design und Schriftgröße gehört immer dazu, bei nur einem
-Design allein mit der Schriftgröße. Die
-Schriftgröße ändert Text, Abstände und Höhen gemeinsam. Änderungen gelten sofort oder über
+Design allein mit der Schriftgröße. Die Schriftgröße ist immer ein Schieberegler mit den Stufen 80, 90, 100, 110, 125, 150 %, beim ersten
+Start 100 %, der Wert steht daneben. Sie ändert Text, Abstände und Höhen gemeinsam. Änderungen gelten sofort oder über
 „Übernehmen“ und „Verwerfen“, aber einheitlich im ganzen Programm.
 
 ## Fenster und Icon
