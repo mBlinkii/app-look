@@ -3,5 +3,6 @@
   "version": "1.1.0",
   "description": "Einheitliches Aussehen für Desktop-Programme, unabhängig von Programmiersprache und UI-Baukasten. / One consistent look for desktop apps, in any language or UI toolkit.",
   "author": { "name": "Blinkii" },
+  "license": "MIT",
   "keywords": ["design", "ui", "desktop", "design-system", "theme"]
 }

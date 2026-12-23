@@ -5,10 +5,10 @@ unterscheiden sich, das Design nicht. Es ist an keine Programmiersprache gebunde
 
 ## Installieren
 
-In Claude Code, mit dem Pfad oder der Git-Adresse dieses Ordners:
+In Claude Code:
 
 ```
-/plugin marketplace add <Pfad oder Git-Adresse>
+/plugin marketplace add Blinkii/app-look
 /plugin install app-look@app-look
 ```
 
@@ -31,3 +31,7 @@ In Claude Code, mit dem Pfad oder der Git-Adresse dieses Ordners:
 
 Alle Beispiele sind erfunden. Schriftdateien sind nicht enthalten, die Programme nutzen die
 Schrift des Systems.
+
+## Lizenz
+
+MIT, siehe `LICENSE`.
