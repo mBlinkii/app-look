@@ -24,8 +24,9 @@ Namen in `Codeschrift` sind Rollen aus `design.json`. Maße stehen dort, hier st
 - **Eingeklappt:** nur Symbole mit Tooltip, die Hauptaktion als „+“ oder passendes Zeichen. Abschnitte
   und Design-Wahl entfallen. Der Zustand bleibt gespeichert.
 - **Abschnitt:** kurze Liste mit Farbpunkt, Name und Zahl. Bei wenig Höhe verschwindet er zuerst.
-- **Kopfleiste:** links Suche oder Zustand, rechts Speicherstand und Aktion. Hat das Programm nichts
-  davon, entfällt sie ganz. Speichert es automatisch, gibt es keinen Knopf „Speichern“.
+- **Kopfleiste:** links Suche oder Zustand, rechts Speicherstand und Aktion. Braucht keine Seite etwas
+  davon, entfällt sie ganz. Braucht mindestens eine Seite sie, bleibt sie auf allen Seiten stehen, notfalls leer,
+  damit beim Seitenwechsel nichts springt. Speichert das Programm automatisch, gibt es keinen Knopf „Speichern“.
 - **Inhalt:** scrollt senkrecht, Seitenleiste und Kopfleiste bleiben stehen. Kein waagerechtes Scrollen
   außer in breiten Tabellen und Protokollen.
 - **Statuszeile unten:** nur, solange ein Vorgang läuft oder eine Meldung ansteht.

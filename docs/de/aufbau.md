@@ -64,7 +64,13 @@ Die Schiene ist an beiden Enden 9 px eingerückt.
 
 Mittig im Fenster, mindestens 400 breit, Innenabstand 14. Titel mit Zeilenhöhe 27, 6 px Abstand, Satz, kleine
 gedämpfte Zeile, 12 px Abstand, unten links Knöpfe mit Höhe 30 und Abstand 8. Beim Löschen: „Löschen“ in Rot, dann
-„Abbrechen“. Alles dahinter ist gleichmäßig abgedunkelt. Weicher Schatten 0 / 4 / 16.
+„Abbrechen“.
+
+**Formular im Dialog:** Beschriftung am linken Innenrand, die Felder beginnen 110 weiter rechts. Braucht eine
+Beschriftung mehr Platz, rücken alle Felder gemeinsam nach rechts, bis nach der längsten 12 px frei bleiben. Zeilen
+mit Höhe 30 und Abstand 8, Feldbreiten wie auf der Einstellungsseite. 10 px unter dem Titel, 16 px über den Knöpfen.
+
+Alles hinter dem Dialog ist gleichmäßig abgedunkelt. Weicher Schatten 0 / 4 / 16.
 
 ## Kleine Teile
 

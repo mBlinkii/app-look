@@ -65,7 +65,13 @@ is inset by 9 px at both ends.
 
 Centered in the window, 400 wide or more, padding 14. Title with a line height of 27, 6 px gap, sentence, then the
 small muted line, 12 px gap, buttons of height 30 at the bottom left with a gap of 8. For deleting: "Delete" in red,
-then "Cancel". Everything behind it is dimmed evenly, including sidebar and top bar. Soft shadow 0 / 4 / 16.
+then "Cancel".
+
+**Form in a dialog:** labels at the left inner edge, fields start 110 further right. If a label needs more room, all
+fields move right together until 12 px stay free after the longest one. Rows of 30 with a gap of 8, field widths as
+on the settings page. 10 px below the title, 16 px above the buttons.
+
+Everything behind the dialog is dimmed evenly, including sidebar and top bar. Soft shadow 0 / 4 / 16.
 
 ## Small parts
 

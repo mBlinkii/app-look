@@ -1,6 +1,6 @@
 ---
 name: ui
-description: Gives desktop apps one fixed, always identical look (window layout, colors, text sizes, components), independent of programming language and UI toolkit. Use when a desktop app or windowed tool is built from scratch, when a page, dialog or setting is added to an app with this look, or when an app's interface should be unified or reviewed, even if app-look is not mentioned. Not for websites, mobile apps, console programs or projects with their own design system. Auf Deutsch - Einheitliches Aussehen für Desktop-Programme; benutzen, wenn ein Programm oder Tool mit Fenster gebaut, erweitert, vereinheitlicht oder seine Oberfläche geprüft werden soll.
+description: Gives desktop apps one fixed, always identical look (window layout, colors, text sizes, components), independent of programming language and UI toolkit. Use when a desktop app or windowed tool is planned, sketched or built from scratch, already before the first mockup or design proposal, when a page, dialog or setting is added to an app with this look, or when an app's interface should be unified or reviewed, even if app-look is not mentioned. Not for websites, mobile apps, console programs or projects with their own design system. Auf Deutsch - Einheitliches Aussehen für Desktop-Programme; benutzen, wenn ein Programm oder Tool mit Fenster geplant, skizziert, gebaut, erweitert, vereinheitlicht oder seine Oberfläche geprüft werden soll.
 ---
 
 # app-look
@@ -28,7 +28,8 @@ component as described, draw it yourself. If a difference remains, say so.
 ## New app or new page
 
 1. Derive menu items, primary action and content from the task. If the project already has a different
-   design of its own, ask before replacing it.
+   design of its own, ask before replacing it. Every sketch, mockup or plan already shows this frame, even
+   when another skill leads the planning.
 2. Map `design.json` in **one** place in the code, using the same role names. After that, no color or
    text size appears anywhere else.
 3. Build the frame first (sidebar, top bar, content, design picker), then the pages from the components.

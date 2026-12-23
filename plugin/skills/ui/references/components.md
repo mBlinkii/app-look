@@ -25,7 +25,8 @@ Names in `code style` are roles from `design.json`. Sizes are listed there, beha
   the design picker disappear. The state is saved.
 - **Section:** a short list with color dot, name and number. It is the first to go when height is short.
 - **Top bar:** search or status on the left, save state and action on the right. If the app has none of
-  these, leave the bar out. If it saves automatically, there is no "Save" button.
+  these on any page, leave the bar out. If at least one page needs it, it stays on all pages, empty where there is
+  nothing to show, so that nothing jumps when the page changes. If it saves automatically, there is no "Save" button.
 - **Content:** scrolls vertically while sidebar and top bar stay in place. No horizontal scrolling except in
   wide tables and logs.
 - **Status line at the bottom:** only while a task is running or a message is pending.

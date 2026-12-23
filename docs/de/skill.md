@@ -25,7 +25,8 @@ nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Untersc
 ## Neues Programm oder neue Seite
 
 1. Menüpunkte, Hauptaktion und Inhalte aus der Aufgabe ableiten. Hat das Projekt schon ein eigenes,
-   anderes Design, vor dem Ersetzen fragen.
+   anderes Design, vor dem Ersetzen fragen. Schon jede Skizze und jeder Plan zeigt diesen Rahmen, auch wenn
+   ein anderer Skill die Planung leitet.
 2. `design.json` an **einer** Stelle im Code abbilden, mit denselben Rollennamen. Danach stehen
    nirgends sonst Farbwerte oder Schriftgrößen.
 3. Zuerst den Rahmen bauen (Seitenleiste, Kopfleiste, Inhalt, Design-Wahl), dann die Seiten aus den
