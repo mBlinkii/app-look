@@ -65,6 +65,7 @@
   "table": { "column_gap": 24, "row_padding_y": 9, "border": 1 },
   "chart": { "height": 200, "bar_max": 24, "bar_radius_top": 4, "stack_gap": 2, "line": 2, "grid": 1, "axis_width": 52, "area_opacity": 0.18 },
   "dialog": { "min": 400, "max": 640, "radius": 8, "padding": 14, "scrim": 0.6, "scrim_light": 0.4 },
+  "scroll_bar": { "width": 8, "radius": 4 },
   "tooltip": { "max": 420, "radius": 6, "padding": 8 },
   "suggestion_surface": { "mix_dark": 0.14, "mix_light": 0.07 },
   "text_selection_surface": { "mix_dark": 0.16, "mix_light": 0.14 },

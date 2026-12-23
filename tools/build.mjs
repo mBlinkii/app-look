@@ -13,7 +13,7 @@ for (const [key, t] of Object.entries(d.designs)) {
   css.push(`[data-design="${key}"] { color-scheme: ${t.dark ? "dark" : "light"}; ${Object.entries(c).map(([a, b]) => `--${a.replaceAll("_", "-")}: ${b};`).join(" ")} --suggestion-bg: ${sug}; --selection-bg: ${sel}; --scrim: ${t.dark ? d.dialog.scrim : d.dialog.scrim_light}; }`);
   const surfaces = ["app_bg", "sidebar_bg", "card_bg", "subtle_bg", "nav_hover_bg", "nav_active_bg"], g = d.all_designs, pairs = [];
   for (const v of ["text_primary", "text_muted", "accent_text", "good", "bad", "warn"]) for (const b of surfaces) pairs.push([`${v} on ${b}`, c[v], c[b], text]);
-  pairs.push(["primary", c.primary_fg, c.primary_bg, text], ["primary hover", c.primary_fg, c.primary_hover_bg, text], ["danger", g.danger_fg, g.danger_bg, text], ["danger hover", g.danger_fg, g.danger_hover_bg, text], ["suggestion", c.good, sug, text], ["text selection", c.text_primary, sel, text], ["button hover", c.text_primary, c.card_border, text], ["bar", c.bar_fill, c.card_bg, graphic]);
+  pairs.push(["primary", c.primary_fg, c.primary_bg, text], ["primary hover", c.primary_fg, c.primary_hover_bg, text], ["danger", g.danger_fg, g.danger_bg, text], ["danger hover", g.danger_fg, g.danger_hover_bg, text], ["suggestion", c.good, sug, text], ["text selection", c.text_primary, sel, text], ["button hover", c.text_primary, c.card_border, text], ["bar", c.bar_fill, c.card_bg, graphic], ["scroll bar", c.bar_fill, c.app_bg, graphic]);
   for (const x of [...d.data_colors.order, d.data_colors.other]) pairs.push(["data " + x, x, c.card_bg, graphic]);
   for (const [what, a, b, min] of pairs) { count++; if (ratio(a, b) < min) weak.push(`${key}, ${what}: ${ratio(a, b).toFixed(2)}`); }
 }

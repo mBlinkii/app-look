@@ -39,10 +39,11 @@ first card starts at y 115.
 - **Metrics:** three cards of 320 × 124 at x 256, 592 and 928. Inside, from the top of the card: label at 15,
   number at 33 with a line height of 34, bar at 69 with a height of 6, explanation at 79, comparison at 95. Without
   a bar, explanation and comparison move up to 67 and 83. The comparison starts with ▲ or ▼, or says "unchanged".
+  With a bar, the last line reaches 2 px into the bottom padding. Do not clip it there.
 - **Chart card:** at y 255, 992 × 258. Title and legend share one row: squares of 12 with radius 3 and muted text in
-  label size. Below it the drawing, 200 high: axis numbers right-aligned in the first 42 px, plot from 52 px on, 28 px
+  label size, 22 px before each entry and 8 px between square and text. Below it the drawing, 200 high: axis numbers right-aligned in the first 42 px, plot from 52 px on, 28 px
   for the day names at the bottom. Four or five grid lines. Bars are 24 wide, centered in equal slots.
-- **Notices card:** at y 529. Each notice is 20 high with a gap of 4: sign of 20 × 20, 8 px gap, text in the same color
+- **Notices card:** at y 529. Each notice is 20 high with 4 px below it, also after the last: sign of 20 × 20, 8 px gap, text in the same color
   as the sign. The error sign is a filled circle of radius 8, the warning sign a filled triangle, both with an
   exclamation mark in `card_bg`.
 
@@ -57,7 +58,8 @@ centered muted sentence, 8 px below it a default button, 32 px of space above an
 
 One card per topic. Rows of 30 with a gap of 8: label at the left inner edge, control 262 further right. Pickers are
 180 wide, text fields 260, number fields 115. Hint, unit or value follows 8 px after the control. A slider is 260
-wide with a round handle of 16 in `card_bg` and a 2.5 px ring in `accent_text`; the part left of it is filled.
+wide with a round handle of 16 in `card_bg` and a 2.5 px ring in `accent_text`; the part left of it is filled. The track
+is inset by 9 px at both ends.
 
 ## Dialog
 
@@ -70,6 +72,8 @@ then "Cancel". Everything behind it is dimmed evenly, including sidebar and top 
 - **Chip:** height 30, radius 6. **Badge:** height 20, small text, radius 4, `subtle_bg`, no border.
 - **Radio and checkbox:** 16 with a 1 px border in `text_muted`, text 6 px to the right. When on: border, dot of 8 or
   check mark in `accent_text`. The checkbox has radius 4.
+- **Scroll bar:** 8 wide at the right edge of the area, inside the padding, so the content never gets narrower. Only
+  the handle is visible, in `bar_fill` with radius 4, no track and no arrows.
 - **Tooltip:** `card_bg` with a `card_border` line, soft shadow 0 / 2 / 10.
 - **Suggestion:** height 37, padding 12, the word "Suggestion" semibold in `good`, then the text.
 

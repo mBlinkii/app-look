@@ -39,10 +39,11 @@ erste Karte beginnt bei y 115.
 - **Kennzahlen:** drei Karten mit 320 × 124 bei x 256, 592 und 928. Darin, ab Kartenoberkante: Bezeichnung bei 15,
   Zahl bei 33 mit Zeilenhöhe 34, Balken bei 69 mit Höhe 6, Erklärung bei 79, Vergleich bei 95. Ohne Balken rücken
   Erklärung und Vergleich auf 67 und 83. Der Vergleich beginnt mit ▲ oder ▼ oder sagt „unverändert“.
+  Mit Balken ragt die letzte Zeile 2 px in den unteren Innenabstand. Dort nicht abschneiden.
 - **Diagrammkarte:** bei y 255, 992 × 258. Titel und Legende in einer Zeile: Quadrate von 12 mit Radius 3, gedämpfter
-  Text. Darunter die Zeichnung, 200 hoch: Achsenzahlen rechtsbündig in den ersten 42 px, Fläche ab 52 px, unten 28 px
+  Text, 22 px vor jedem Eintrag, 8 px zwischen Quadrat und Text. Darunter die Zeichnung, 200 hoch: Achsenzahlen rechtsbündig in den ersten 42 px, Fläche ab 52 px, unten 28 px
   für die Tage. Vier oder fünf Gitterlinien. Balken 24 breit, mittig in gleich breiten Feldern.
-- **Hinweiskarte:** bei y 529. Jeder Hinweis ist 20 hoch, Abstand 4: Zeichen 20 × 20, 8 px Abstand, Text in derselben
+- **Hinweiskarte:** bei y 529. Jeder Hinweis ist 20 hoch mit 4 px darunter, auch nach dem letzten: Zeichen 20 × 20, 8 px Abstand, Text in derselben
   Farbe. Fehler: gefüllter Kreis mit Radius 8, Warnung: gefülltes Dreieck, beide mit Ausrufezeichen in `card_bg`.
 
 ## Listenseite
@@ -57,6 +58,7 @@ darunter ein Standardknopf, darüber und darunter 32 px Luft.
 Eine Karte je Thema. Zeilen von 30 mit Abstand 8: Beschriftung links, Bedienelement 262 weiter rechts. Auswahllisten
 sind 180 breit, Textfelder 260, Zahlenfelder 115. Hinweis, Einheit oder Wert folgt nach 8 px. Ein Schieberegler ist
 260 breit, mit rundem Griff von 16 in `card_bg` und 2,5 px Ring in `accent_text`, links davon ist er gefüllt.
+Die Schiene ist an beiden Enden 9 px eingerückt.
 
 ## Dialog
 
@@ -69,6 +71,8 @@ gedämpfte Zeile, 12 px Abstand, unten links Knöpfe mit Höhe 30 und Abstand 8.
 - **Chip:** Höhe 30, Radius 6. **Plakette:** Höhe 20, kleiner Text, Radius 4, `subtle_bg`, kein Rahmen.
 - **Optionsfeld und Kästchen:** 16 mit 1 px Rahmen in `text_muted`, Text 6 px rechts. Eingeschaltet: Rahmen, Punkt von
   8 oder Haken in `accent_text`. Das Kästchen hat Radius 4.
+- **Bildlaufleiste:** 8 breit am rechten Rand des Bereichs, innerhalb des Innenabstands, damit der Inhalt nie schmaler
+  wird. Nur der Griff ist sichtbar, in `bar_fill` mit Radius 4, ohne Schiene und Pfeile.
 - **Tooltip:** `card_bg` mit Linie in `card_border`, weicher Schatten 0 / 2 / 10.
 - **Vorschlag:** Höhe 37, Innenabstand 12, das Wort „Vorschlag“ halbfett in `good`, dann der Text.
 
