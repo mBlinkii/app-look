@@ -1,8 +1,9 @@
 {
   "name": "app-look",
-  "version": "1.1.0",
-  "description": "Einheitliches Aussehen für Desktop-Programme, unabhängig von Programmiersprache und UI-Baukasten. / One consistent look for desktop apps, in any language or UI toolkit.",
+  "version": "1.2.0",
+  "description": "One consistent look for desktop apps, in any language or UI toolkit. / Einheitliches Aussehen für Desktop-Programme, unabhängig von Programmiersprache und UI-Baukasten.",
   "author": { "name": "Blinkii" },
   "license": "MIT",
+  "homepage": "https://github.com/mBlinkii/app-look",
   "keywords": ["design", "ui", "desktop", "design-system", "theme"]
 }

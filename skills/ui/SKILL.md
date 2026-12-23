@@ -1,58 +1,56 @@
 ---
 name: ui
-description: Gibt Desktop-Programmen ein festes, immer gleiches Aussehen (Fensteraufbau, Farben, Schriftgrößen, Bausteine), unabhängig von Programmiersprache und UI-Baukasten. Benutzen, wenn ein Desktop-Programm oder Tool mit Fenster neu gebaut wird, wenn eine Seite, ein Dialog oder eine Einstellung in einem Programm mit diesem Aussehen dazukommt, oder wenn eine Oberfläche vereinheitlicht oder geprüft werden soll, auch wenn app-look nicht genannt wird. Use when building, extending or reviewing the UI of a desktop app or windowed tool in any language. Nicht für Webseiten, Handy-Apps, Konsolenprogramme oder Projekte mit eigenem Designsystem.
+description: Gives desktop apps one fixed, always identical look (window layout, colors, text sizes, components), independent of programming language and UI toolkit. Use when a desktop app or windowed tool is built from scratch, when a page, dialog or setting is added to an app with this look, or when an app's interface should be unified or reviewed, even if app-look is not mentioned. Not for websites, mobile apps, console programs or projects with their own design system. Auf Deutsch - Einheitliches Aussehen für Desktop-Programme; benutzen, wenn ein Programm oder Tool mit Fenster gebaut, erweitert, vereinheitlicht oder seine Oberfläche geprüft werden soll.
 ---
 
 # app-look
 
-Jedes Programm mit diesem Skill sieht gleich aus. Verschieden sind nur Name, Icon, Menüpunkte,
-Inhalte und Funktionen. Wer zwei dieser Programme nebeneinander öffnet, soll sie für Teile
-derselben Reihe halten.
+Every app built with this skill looks the same. Only name, icon, menu items, content and features
+differ. Someone who opens two of these apps side by side should take them for parts of one series.
 
-## Quellen
+Talk to the user in their language.
 
-- `design.json`: verbindliche Farben und Maße. Werte dort nachschlagen, nie schätzen oder aus dem
-  Gedächtnis nehmen.
-- `muster.html`: verbindliches Aussehen. Bei Widerspruch zu einem Text gilt für Werte `design.json`,
-  für alles andere die Musterseite.
-- `references/bausteine.md`: vor dem Bau der Oberfläche lesen.
-- `references/pruefung.md`: lesen, wenn ein bestehendes Programm geprüft oder angeglichen wird.
-- `references/technik.md`: nur lesen, wenn egui, Slint oder HTML benutzt wird.
+## Sources
 
-## Technik
+- `design.json`: binding colors and sizes. Look values up there, never estimate or recall them.
+- `reference.html`: binding look. If it contradicts a text, `design.json` wins for values and the
+  reference page wins for everything else.
+- `references/components.md`: read before building the interface.
+- `references/review.md`: read when an existing app is reviewed or aligned.
+- `references/tech.md`: read only when using egui, Slint or HTML.
 
-Die Technik gehört nicht zum Design. Es gilt, was der Nutzer nennt oder das Projekt schon benutzt.
-Ist beides offen, eine passende wählen und in einem Satz begründen. Kann ein Baukasten einen Baustein
-nicht wie im Muster darstellen, den Baustein selbst zeichnen. Bleibt ein Unterschied, ihn nennen.
+## Technology
 
-## Neues Programm oder neue Seite
+Technology is not part of the design. Use what the user names or what the project already uses. If both
+are open, pick something suitable and give the reason in one sentence. If a toolkit cannot show a
+component as in the reference, draw it yourself. If a difference remains, say so.
 
-1. Menüpunkte, Hauptaktion und Inhalte aus der Aufgabe ableiten. Hat das Projekt schon ein eigenes,
-   anderes Design, vor dem Ersetzen fragen.
-2. `design.json` an **einer** Stelle im Code abbilden, mit denselben Rollennamen. Danach stehen
-   nirgends sonst Farbwerte oder Schriftgrößen.
-3. Zuerst den Rahmen bauen (Seitenleiste, Kopfleiste, Inhalt, Design-Wahl), dann die Seiten aus den
-   Bausteinen.
-4. Das Programm starten und in Graphit, Schiefer und Hell ansehen, dazu einmal im kleinsten Fenster
-   und mit eingeklappter Seitenleiste. Mit derselben Ansicht der Musterseite vergleichen, etwa
-   `muster.html#schiefer/einstellungen`. Abweichungen beheben.
-5. Erst dann „fertig“ melden. Lässt sich das Programm nicht starten oder ansehen, genau das sagen.
+## New app or new page
 
-## Feste Regeln
+1. Derive menu items, primary action and content from the task. If the project already has a different
+   design of its own, ask before replacing it.
+2. Map `design.json` in **one** place in the code, using the same role names. After that, no color or
+   text size appears anywhere else.
+3. Build the frame first (sidebar, top bar, content, design picker), then the pages from the components.
+4. Run the app and look at it in Graphite, Slate and Light, plus once in the smallest window and once
+   with the sidebar collapsed. Compare with the same view of the reference page, for example
+   `reference.html#slate/settings`. Fix deviations.
+5. Only then report it as done. If the app cannot be run or viewed, say exactly that.
 
-1. **Drei Designs:** Graphit, Schiefer, Hell, dazu „System“ (dunkel: Graphit, hell: Hell) als
-   Vorgabe beim ersten Start. Die Wahl wirkt sofort und bleibt gespeichert. Die Titelleiste des
-   Fensters wird passend hell oder dunkel.
-2. **Keine Farbe je Programm.** Auch auf Wunsch nach „etwas Eigenem“ zuerst auf Name und Icon
-   verweisen. Besteht der Nutzer darauf, gilt sein Wort.
-3. **Der Rahmen bleibt**, auch bei einem Programm mit nur einer Seite: Seitenleiste mit dieser Seite
-   und „Einstellungen“.
-4. **Höchstens eine Hauptaktion je Bereich:** eine unten in der Seitenleiste, eine im Seitenkopf,
-   eine im Dialog. Alles andere ist ein Standardknopf.
-5. **Rot gefüllt** ist nur, was etwas endgültig löscht oder abbricht.
-6. **Farbe trägt nie allein die Bedeutung.** Immer Text, Zeichen oder Form dazu.
-7. **Datenfarben** nur für Daten, in fester Reihenfolge, je Gruppe überall dieselbe Farbe.
-8. **Tastatur:** Alles ist erreichbar, der Fokus sichtbar. Strg+S speichert (macOS: Cmd+S), Enter
-   bestätigt einzeilige Felder, Esc bricht Dialoge ab.
-9. **Nichts springt:** Hover, Fokus und Meldungen ändern keine Größen.
-10. **Keine Verzierung:** keine Verläufe, Emojis, Schatten auf Karten oder Animationen zum Schmuck.
+## Fixed rules
+
+1. **Three designs:** Graphite, Slate, Light, plus "System" (dark: Graphite, light: Light) as the default
+   on first start. The choice applies at once and is saved. The window's title bar turns dark or light
+   to match.
+2. **No color per app.** If the user wants "something of its own", point to name and icon first. If they
+   insist, their word counts.
+3. **The frame stays**, even for an app with a single page: a sidebar with that page and "Settings".
+4. **At most one primary action per area:** one at the bottom of the sidebar, one in the page header, one
+   in a dialog. Everything else is a default button.
+5. **Filled red** is only for what deletes or aborts something for good.
+6. **Color never carries meaning alone.** Always add text, a sign or a shape.
+7. **Data colors** are only for data, in the fixed order, with the same color per group everywhere.
+8. **Keyboard:** everything is reachable and focus is visible. Ctrl+S saves (macOS: Cmd+S), Enter confirms
+   single-line fields, Esc cancels dialogs.
+9. **Nothing jumps:** hover, focus and messages do not change sizes.
+10. **No ornament:** no gradients, emojis, shadows on cards or decorative animation.

@@ -1,9 +1,9 @@
 {
-  "hinweis": "Verbindliche Werte. Farben als #RRGGBB, Maße in logischen Pixeln bei 100 % Skalierung.",
+  "note": "Binding values. Colors as #RRGGBB, sizes in logical pixels at 100 % scaling.",
   "designs": {
-    "graphit": {
-      "name": "Graphit", "dunkel": true,
-      "farben": {
+    "graphite": {
+      "name": { "en": "Graphite", "de": "Graphit" }, "dark": true,
+      "colors": {
         "app_bg": "#171717", "sidebar_bg": "#1D1D1D", "card_bg": "#1D1D1D", "card_border": "#2C2C2C",
         "subtle_bg": "#262626", "nav_hover_bg": "#232323", "nav_active_bg": "#2B2B2B",
         "text_primary": "#ECECEA", "text_muted": "#9C9C97", "bar_track": "#2A2A2A", "bar_fill": "#B9B9B4",
@@ -11,9 +11,9 @@
         "primary_bg": "#ECECEA", "primary_hover_bg": "#FFFFFF", "primary_fg": "#171717"
       }
     },
-    "schiefer": {
-      "name": "Schiefer", "dunkel": true,
-      "farben": {
+    "slate": {
+      "name": { "en": "Slate", "de": "Schiefer" }, "dark": true,
+      "colors": {
         "app_bg": "#26282C", "sidebar_bg": "#202226", "card_bg": "#2B2D32", "card_border": "#3A3D43",
         "subtle_bg": "#33363C", "nav_hover_bg": "#2D3035", "nav_active_bg": "#34373D",
         "text_primary": "#E4E6EA", "text_muted": "#A6AAB2", "bar_track": "#34373D", "bar_fill": "#7D828B",
@@ -21,9 +21,9 @@
         "primary_bg": "#5FB3A3", "primary_hover_bg": "#72C2B3", "primary_fg": "#10201D"
       }
     },
-    "hell": {
-      "name": "Hell", "dunkel": false,
-      "farben": {
+    "light": {
+      "name": { "en": "Light", "de": "Hell" }, "dark": false,
+      "colors": {
         "app_bg": "#FBFBFA", "sidebar_bg": "#F3F3F1", "card_bg": "#FFFFFF", "card_border": "#E4E4E0",
         "subtle_bg": "#EFEFEC", "nav_hover_bg": "#ECECE9", "nav_active_bg": "#E5E5E1",
         "text_primary": "#1C1C1A", "text_muted": "#63635C", "bar_track": "#E9E9E5", "bar_fill": "#8A8A84",
@@ -32,40 +32,40 @@
       }
     }
   },
-  "alle_designs": { "danger_bg": "#C0392B", "danger_hover_bg": "#A93226", "danger_fg": "#FFFFFF" },
-  "erster_start": { "system_dunkel": "graphit", "system_hell": "hell" },
-  "datenfarben": {
-    "reihenfolge": ["#5A8BCA", "#A8832E", "#9977BE", "#7A9546", "#BB6C92", "#998A31", "#1898B7", "#C36C6D", "#7683CB", "#649958", "#AE70A9", "#8D8F37"],
-    "sonstige": "#8A8F97"
+  "all_designs": { "danger_bg": "#C0392B", "danger_hover_bg": "#A93226", "danger_fg": "#FFFFFF" },
+  "first_start": { "system_dark": "graphite", "system_light": "light" },
+  "data_colors": {
+    "order": ["#5A8BCA", "#A8832E", "#9977BE", "#7A9546", "#BB6C92", "#998A31", "#1898B7", "#C36C6D", "#7683CB", "#649958", "#AE70A9", "#8D8F37"],
+    "other": "#8A8F97"
   },
-  "schrift": {
-    "familien": ["Segoe UI", "system-ui", "sans-serif"], "festbreite": ["Consolas", "ui-monospace", "monospace"],
-    "gewicht_normal": 400, "gewicht_halbfett": 600,
-    "klein": 12, "beschriftung": 13, "text": 14, "festbreite_groesse": 13, "kartentitel": 15,
-    "zwischentitel": 17, "dialogtitel": 20, "seitentitel": 22, "kennzahl": 26
+  "font": {
+    "families": ["Segoe UI", "system-ui", "sans-serif"], "monospace": ["Consolas", "ui-monospace", "monospace"],
+    "weight_regular": 400, "weight_semibold": 600,
+    "small": 12, "label": 13, "body": 14, "monospace_size": 13, "card_title": 15,
+    "subheading": 17, "dialog_title": 20, "page_title": 22, "metric": 26
   },
-  "fenster": { "start": [1280, 860], "minimum": [860, 560] },
-  "seitenleiste": {
-    "breite": 224, "breite_eingeklappt": 64, "rand_x": 12, "rand_y": 16, "app_icon": 22, "abstand_nach_marke": 14,
-    "zeile": 32, "zeilenabstand": 2, "symbol": 18, "symbol_strich": 1.7, "symbol_x": 10, "text_x": 38,
-    "abschnitt_abstand": 18, "abschnitt_zeile": 26, "farbpunkt": 8, "einklappen_zeile": 30
+  "window": { "initial": [1280, 860], "minimum": [860, 560] },
+  "sidebar": {
+    "width": 224, "width_collapsed": 64, "padding_x": 12, "padding_y": 16, "app_icon": 22, "gap_after_brand": 14,
+    "row": 32, "row_gap": 2, "icon": 18, "icon_stroke": 1.7, "icon_x": 10, "text_x": 38,
+    "section_gap": 18, "section_row": 26, "color_dot": 8, "collapse_row": 30
   },
-  "kopfleiste": { "rand_links": 32, "rand_rechts": 24, "rand_y": 8, "linie_unten": 1 },
-  "inhalt": { "rand_links": 32, "rand_rechts": 32, "rand_oben": 26, "rand_unten": 18, "titel_abstand": 12 },
-  "karte": { "radius": 8, "linie": 1, "rand_x": 16, "rand_y": 14, "abstand": 16, "titel_abstand": 6 },
-  "kennzahl": { "hoehe": 124, "spalten": 3, "spalten_schmal": 2, "schmal_unter_inhaltsbreite": 632 },
-  "bedienung": {
-    "radius": 6, "linie": 1, "fokus_linie": 2, "fokus_abstand_gefuellte_knoepfe": 2, "hoehe": 30, "hoehe_hauptaktion": 32, "innen_x": 12, "innen_y": 6,
-    "abstand_x": 8, "abstand_y": 6, "gesperrt_deckkraft": 0.5,
-    "feld_text": 260, "feld_zahl": 115, "beschriftung_spalte": 262,
-    "auswahlkreis": 16, "auswahlpunkt": 8, "schieber_spur": 6, "schieber_griff": 16, "reiter_strich": 2
+  "top_bar": { "padding_left": 32, "padding_right": 24, "padding_y": 8, "border_bottom": 1 },
+  "content": { "padding_left": 32, "padding_right": 32, "padding_top": 26, "padding_bottom": 18, "title_gap": 12 },
+  "card": { "radius": 8, "border": 1, "padding_x": 16, "padding_y": 14, "gap": 16, "title_gap": 6 },
+  "metric": { "height": 124, "columns": 3, "columns_narrow": 2, "narrow_below_content_width": 632 },
+  "controls": {
+    "radius": 6, "border": 1, "focus_border": 2, "focus_offset_filled_buttons": 2, "height": 30, "height_primary_action": 32, "padding_x": 12, "padding_y": 6,
+    "gap_x": 8, "gap_y": 6, "disabled_opacity": 0.5,
+    "field_text": 260, "field_number": 115, "label_column": 262,
+    "radio": 16, "radio_dot": 8, "slider_track": 6, "slider_handle": 16, "tab_underline": 2
   },
-  "balken": { "hoehe": 6, "radius": 3 },
-  "tabelle": { "spaltenabstand": 24, "zeile_innen_y": 9, "linie": 1 },
-  "diagramm": { "hoehe": 200, "balken_max": 24, "balken_radius_oben": 4, "stapel_luecke": 2, "linie": 2, "gitter": 1, "achse_breite": 52, "flaeche_deckkraft": 0.18 },
-  "dialog": { "min": 400, "max": 640, "radius": 8, "rand": 14, "abdunkeln": 0.6, "abdunkeln_hell": 0.4 },
-  "tooltip": { "max": 420, "radius": 6, "rand": 8 },
-  "hinweisflaeche": { "mischung_dunkel": 0.14, "mischung_hell": 0.07 },
-  "auswahlflaeche": { "mischung_dunkel": 0.16, "mischung_hell": 0.14 },
-  "kontrast": { "text": 4.5, "bedienelement_und_grafik": 3.0 }
+  "bar": { "height": 6, "radius": 3 },
+  "table": { "column_gap": 24, "row_padding_y": 9, "border": 1 },
+  "chart": { "height": 200, "bar_max": 24, "bar_radius_top": 4, "stack_gap": 2, "border": 2, "grid": 1, "axis_width": 52, "area_opacity": 0.18 },
+  "dialog": { "min": 400, "max": 640, "radius": 8, "padding": 14, "scrim": 0.6, "scrim_light": 0.4 },
+  "tooltip": { "max": 420, "radius": 6, "padding": 8 },
+  "suggestion_surface": { "mix_dark": 0.14, "mix_light": 0.07 },
+  "text_selection_surface": { "mix_dark": 0.16, "mix_light": 0.14 },
+  "contrast": { "body": 4.5, "controls_and_graphics": 3.0 }
 }

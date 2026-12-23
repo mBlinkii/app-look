@@ -17,6 +17,9 @@ Stelle, eigene Zeichnung statt fremder Standardoptik, passende Titelleiste.
 - Linien in ganzen Pixeln. Bei 1,5 px springt ein Textfeld beim Hineinklicken.
 - Halbfett braucht eine eigene Schriftfamilie. Fehlt die Schriftdatei, auf die eingebaute zurückfallen.
 - Seitenleiste, Menüpunkte, Reiter und Schieber selbst zeichnen.
+- Inhalte in einem festen Rechteck mit `new_child` anlegen. `scope_builder` verschiebt die Zeichenposition
+  der äußeren `Ui`, dann rutscht die nächste Karte über die aktuelle.
+- `animation_time` auf 0 setzen, sonst blenden Dialoge ein.
 - winit setzt die Titelleiste nach einer Änderung der Windows-Einstellungen auf das Systemdesign zurück.
   Bei fest gewähltem Design danach erneut setzen.
 

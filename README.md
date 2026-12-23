@@ -1,9 +1,20 @@
 # app-look
 
-Ein Claude-Code-Plugin, mit dem Desktop-Programme immer gleich aussehen. Inhalte und Funktionen
-unterscheiden sich, das Design nicht. Es ist an keine Programmiersprache gebunden.
+**English** · [Deutsch](README.de.md)
 
-## Installieren
+A Claude Code plugin that gives desktop apps one consistent look. Content and features differ, the design does
+not. It works with any programming language and UI toolkit.
+
+![Sample app Plants in the Slate design](docs/images/overview-slate.png)
+
+| Graphite | Light |
+|---|---|
+| ![Overview in Graphite](docs/images/overview-graphite.png) | ![Overview in Light](docs/images/overview-light.png) |
+| ![Dialog in Graphite](docs/images/dialog-graphite.png) | ![Settings in Light](docs/images/settings-light.png) |
+
+The pictures show [Plants](examples/plants), a small sample app built with this skill. All data in it is made up.
+
+## Install
 
 In Claude Code:
 
@@ -12,26 +23,42 @@ In Claude Code:
 /plugin install app-look@app-look
 ```
 
-## Benutzen
+## Use
 
-- **Neu:** „Bau mir ein Programm zum Verwalten meiner Pflanzen.“
-- **Prüfen:** „Prüf, ob die Oberfläche zu app-look passt.“
-- **Direkt:** `/app-look:ui`
+- **New app:** "Use app-look to build me an app for my plants."
+- **Review:** "Check whether this interface matches app-look."
+- **Directly:** `/app-look:ui`
 
-## Inhalt
+You choose the technology, or Claude picks one that fits.
 
-| Datei in `skills/ui/` | Zweck |
+## What is always the same
+
+- three designs, Graphite, Slate and Light, switchable at any time
+- window layout with sidebar, top bar and cards
+- text sizes, spacing, buttons, fields, tables, charts and dialogs
+- readable contrast, visible keyboard focus and short, clear texts
+
+Name, icon, menu items, content and features are up to each app.
+
+## What is inside
+
+| File | Purpose |
 |---|---|
-| `SKILL.md` | Ablauf und feste Regeln |
-| `design.json` | alle Farben und Maße, maschinenlesbar |
-| `muster.html` | Musterseite, im Browser öffnen |
-| `references/bausteine.md` | Aufbau und Verhalten der Bausteine |
-| `references/pruefung.md` | bestehende Programme prüfen |
-| `references/technik.md` | optionale Hinweise zu egui, Slint und HTML |
+| [`skills/ui/SKILL.md`](skills/ui/SKILL.md) | workflow and fixed rules |
+| [`skills/ui/design.json`](skills/ui/design.json) | all colors and sizes, machine-readable |
+| [`skills/ui/reference.html`](skills/ui/reference.html) | reference page with every component, open it in a browser |
+| [`skills/ui/references/`](skills/ui/references) | components, reviewing, optional notes on egui, Slint and HTML |
+| [`examples/plants/`](examples/plants) | sample app |
+| [`docs/de/`](docs/de) | German translation of the skill |
 
-Alle Beispiele sind erfunden. Schriftdateien sind nicht enthalten, die Programme nutzen die
-Schrift des Systems.
+## Change the design
 
-## Lizenz
+Edit `skills/ui/design.json` or `tools/reference.template.html`, then run `node tools/build.mjs`. It rebuilds the
+reference page and checks that all colors are readable. The sample app has its own copy of the colors; `cargo test`
+reports any difference.
 
-MIT, siehe `LICENSE`.
+Font files are not included. Apps use the font of the system.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).
